@@ -1,0 +1,21 @@
+{
+  "name": "projectmanagement",
+  "version": "1.0.0",
+  "description": "A project management application",
+  "keywords": [
+    "project",
+    "management",
+    "backend",
+    "api"
+  ],
+  "license": "ISC",
+  "author": "Ali Imam",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": " node index.js"
+  },
+  "devDependencies": {
+    "prettier": "3.7.4"
+  }
+}
